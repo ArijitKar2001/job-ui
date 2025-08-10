@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: theme('colors.primary.DEFAULT');
+    --color-primary-dark: theme('colors.primary.dark');
+    --color-secondary: theme('colors.secondary');
+    --color-accent: theme('colors.accent');
+    --color-success: theme('colors.success');
+    --color-warning: theme('colors.warning');
+    --color-danger: theme('colors.danger');
+  }
+
+  body {
+    @apply m-0 min-h-screen font-sans antialiased bg-gray-50;
+  }
+}
+
+@layer components {
+  .form-input {
+    @apply block w-full px-3 py-2 bg-white border border-gray-300 rounded-lg shadow-sm transition-colors duration-200
+           focus:border-primary focus:ring-2 focus:ring-primary focus:ring-opacity-50 focus:outline-none;
+  }
+
+  .btn {
+    @apply inline-flex items-center px-4 py-2 font-medium rounded-lg transition-all duration-200
+           focus:outline-none focus:ring-2 focus:ring-offset-2 cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary-dark focus:ring-primary;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white hover:bg-accent focus:ring-secondary;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-card p-6;
+  }
+
+  .input-group {
+    @apply space-y-2;
+  }
+
+  .input-label {
+    @apply block text-sm font-medium text-gray-700;
+  }
+}
